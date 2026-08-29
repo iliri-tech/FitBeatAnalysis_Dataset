@@ -165,7 +165,7 @@ correlation = daily_activity_clean[['TotalSteps', 'Calories']].corr()
 
 ### 4.2 Correlation Between Active Minutes and Calories
 
-![Minutes with Activity vs Calories](Images/MinutesWithAactivitiesVsCalories.png)
+![Minutes with Activity vs Calories](Images/MinutesWithActivitiesVsCalories.png)
 
 **Finding:**
 
@@ -193,14 +193,14 @@ Users log/wear the device **most consistently toward the end of the week** (Frid
 
 ### 4.4 Average Steps and Active Minutes by Day of the Week
 
-![Average Daily Steps by Day of Week](Images/AvhDailyStepsbyDaysofWeek.png)
+![Average Daily Steps by Day of Week](Images/AvgDailyStepsbyDaysofWeek.png)
 ![Average Active Minutes by Day of Week](Images/Active_minutesPerDay.png)
 
 **Finding:** Average daily steps and average active minutes follow a very similar weekly shape — both dip on Tuesday, then climb again through Wednesday and Friday, peaking on Saturday. This confirms, at the activity-volume level, the same mid-week softening already observed in logging frequency: it isn't just that fewer people log on Tuesday, they're also moving less on the days they do log.
 
 ### 4.5 Comparison of Most vs. Least Active Users
 
-![Top 10 vs Bottom 10 Users by Average Daily Steps](Images/ComparisonBetweenUsers.png)
+![Top 10 vs Bottom 10 Users by Average Daily Steps](Images/CoparisonBetweenUsers.png)
 
 By filtering for users with ≥10 recorded days, the most and least active users were identified (by average daily steps), revealing a considerable behavioral difference within the same dataset — the top 10 users average roughly 8,600 to over 17,000 steps/day, while the bottom 10 average only about 2,000 to 6,000 steps/day.
 
