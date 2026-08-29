@@ -159,13 +159,13 @@ correlation = daily_activity_clean[['TotalSteps', 'Calories']].corr()
 # Result: r = 0.557
 ```
 
-![Daily Steps vs Calories Burned](images/steps_vs_calories.png)
+![Daily Steps vs Calories Burned](Images/steps_vs_calories.png)
 
 **Finding:** A moderate-to-strong positive correlation (r = 0.56) between step count and calories burned — more steps tend to be associated with more calories burned, as logically expected.
 
 ### 4.2 Correlation Between Active Minutes and Calories
 
-![Minutes with Activity vs Calories](images/active_minutes_vs_calories.png)
+![Minutes with Activity vs Calories](Images/active_minutes_vs_calories.png)
 
 **Finding:**
 
@@ -175,7 +175,7 @@ correlation = daily_activity_clean[['TotalSteps', 'Calories']].corr()
 
 ### 4.3 Logging Patterns by Day of the Week
 
-![Frequency by Day of Week](images/freq_by_day_of_week.png)
+![Frequency by Day of Week](Images/freq_by_day_of_week.png)
 
 **Significant finding:**
 
@@ -193,14 +193,14 @@ Users log/wear the device **most consistently toward the end of the week** (Frid
 
 ### 4.4 Average Steps and Active Minutes by Day of the Week
 
-![Average Daily Steps by Day of Week](images/avg_daily_steps_by_day.png)
-![Average Active Minutes by Day of Week](images/avg_active_minutes_by_day.png)
+![Average Daily Steps by Day of Week](Images/avg_daily_steps_by_day.png)
+![Average Active Minutes by Day of Week](Images/avg_active_minutes_by_day.png)
 
 **Finding:** Average daily steps and average active minutes follow a very similar weekly shape — both dip on Tuesday, then climb again through Wednesday and Friday, peaking on Saturday. This confirms, at the activity-volume level, the same mid-week softening already observed in logging frequency: it isn't just that fewer people log on Tuesday, they're also moving less on the days they do log.
 
 ### 4.5 Comparison of Most vs. Least Active Users
 
-![Top 10 vs Bottom 10 Users by Average Daily Steps](images/top_vs_bottom_users.png)
+![Top 10 vs Bottom 10 Users by Average Daily Steps](Images/top_vs_bottom_users.png)
 
 By filtering for users with ≥10 recorded days, the most and least active users were identified (by average daily steps), revealing a considerable behavioral difference within the same dataset — the top 10 users average roughly 8,600 to over 17,000 steps/day, while the bottom 10 average only about 2,000 to 6,000 steps/day.
 
